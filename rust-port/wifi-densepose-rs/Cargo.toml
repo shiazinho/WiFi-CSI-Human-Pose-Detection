@@ -21,10 +21,10 @@ members = [
 [workspace.package]
 version = "0.2.0"
 edition = "2021"
-authors = ["rUv <ruv@ruv.net>", "WiFi-DensePose Contributors"]
-license = "MIT OR Apache-2.0"
-repository = "https://github.com/ruvnet/wifi-densepose"
-documentation = "https://docs.rs/wifi-densepose"
+authors = ["Euaziel <euaziell@gmail.com>"]
+license = "GPL-3.0-only"
+repository = "https://github.com/euaziel/WiFi-CSI-Human-Pose-Detection"
+documentation = "https://github.com/euaziel/WiFi-CSI-Human-Pose-Detection/tree/main/rust-port/wifi-densepose-rs"
 keywords = ["wifi", "densepose", "csi", "pose-estimation", "rust"]
 categories = ["science", "computer-vision", "wasm"]
 

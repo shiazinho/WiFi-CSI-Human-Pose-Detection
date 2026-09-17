@@ -25,21 +25,21 @@ For CLI usage:
     $ wifi-densepose status
     $ wifi-densepose stop
 
-Author: WiFi-DensePose Team
-License: MIT
+Author: Euaziel <euaziell@gmail.com>
+License: GPL-3.0-only
 """
 
-__version__ = "1.1.0"
-__author__ = "WiFi-DensePose Team"
-__email__ = "team@wifi-densepose.com"
-__license__ = "MIT"
-__copyright__ = "Copyright 2024 WiFi-DensePose Team"
+__version__ = "1.0.0-legacy"
+__author__ = "Euaziel"
+__email__ = "euaziell@gmail.com"
+__license__ = "GPL-3.0-only"
+__copyright__ = "Copyright 2026 Euaziel"
 
 # Package metadata
 __title__ = "wifi-densepose"
 __description__ = "WiFi-based human pose estimation using CSI data and DensePose neural networks"
-__url__ = "https://github.com/wifi-densepose/wifi-densepose"
-__download_url__ = "https://github.com/wifi-densepose/wifi-densepose/archive/main.zip"
+__url__ = "https://github.com/euaziel/WiFi-CSI-Human-Pose-Detection"
+__download_url__ = "https://github.com/euaziel/WiFi-CSI-Human-Pose-Detection/archive/main.zip"
 
 # Version info tuple
 __version_info__ = tuple(int(x) for x in __version__.split('.'))
